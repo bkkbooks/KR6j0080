@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0080/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂瑜伽護摩儀軌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0909.xml
+    old_id: T18n0909
+hash: sha256:e9199254c8d0ae50a223d0e4e78b67360ae5f3c2541fb07ccee1c5a98aa4db34
