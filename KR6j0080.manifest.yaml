@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0080_000.yaml, hash: 'sha256:e9199254c8d0ae50a223d0e4e78b67360ae5f3c2541fb07ccee1c5a98aa4db34'}
-  - {seq: 1, filename: KR6j0080_001.yaml, hash: 'sha256:5e08b3b750e54cbcdcf880ef827338a2a5832cccdbc433296423c8f79e2e4588'}
+  - {seq: 1, filename: KR6j0080_001.yaml, hash: 'sha256:25788b915227c03b4124779065c0f5fd81440de8f496b107739387650c7e9b58'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0080_001.markers.yaml, hash: 'sha256:ff600d349374d0edd536e1b34ca9349df506bfb0023b41bf8b2c74dca9f4d18d'}
+  - {seq: 0, role: markers, filename: assets/KR6j0080_000.markers.yaml, hash: 'sha256:b2285ef29b6e45cfdcd46cb945bf198054e18073d77d0828191210cf4d440478'}
+  - {seq: 1, role: markers, filename: assets/KR6j0080_001.markers.yaml, hash: 'sha256:16e82be39fe1c931cc422bb62adec507e807d25e26706e835dd45c5a9f3fb123'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 金剛頂瑜伽護摩儀軌
   type: juan
   level: 1
-hash: sha256:e52227f787d1dca4d49c686388a756700e3f87c54234f3b2fa973a4f20570412
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:4ed02b818edec49e59008783134b819d8795feef2e8da609104edeb64e6a095e
